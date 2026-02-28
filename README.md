@@ -36,4 +36,4 @@ Proiectul a fost realizat pentru a învăța dezvoltarea aplicațiilor desktop f
 ---
 
 ## Demo Video
-Poți viziona gameplay-ul aici: [YouTube Video](LINK_YOUTUBE_TAU)
+https://youtu.be/kEfZKzX_GUk
